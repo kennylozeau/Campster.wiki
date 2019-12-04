@@ -40,11 +40,11 @@
 |  ------  |  ---------  |  -----------  |
 | id | integer | presence (primary key) |
 | campsite_id | integer | presence (foreign_key, indexed) |
-| user_id | integer | presence (foreign_key, indexed) |
+| camper_id | integer | presence (foreign_key, indexed) |
 | title | string | presence |
 | body | string |  |
 | rating | integer | presence (between 1 and 5) |
 | created_at | datetime | presence |
 | updated_at | datetime | presence |
 * campsite_id references campsites
-* user_id references users
+* camper_id references users
