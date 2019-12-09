@@ -1,6 +1,6 @@
 Welcome to the TipCamp wiki!
 
-# TipCamp Project Documents
+# Campster Project Documents
 
 * [MVP List](https://github.com/kennylozeau/TipCamp/wiki/MVP-List)
 * [Database Schema](https://github.com/kennylozeau/TipCamp/wiki/Schema)
