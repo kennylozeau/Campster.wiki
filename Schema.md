@@ -4,8 +4,10 @@
 |  Column  |  Data Type  |  Validations and Notes |
 |  ------  |  ---------  |  -----------  |
 | id | integer | presence (primary key) |
-| username | string | presence, uniqueness (indexed) |
 | email | string | presence, uniqueness (indexed) |
+| first_name | string | presence |
+| last_name | string | presence |
+| zip_code | integer | presence |
 | password_digest | string | presence |
 | session_token | string | presence, uniqueness (indexed) |
 | created_at | datetime | presence |
@@ -16,9 +18,11 @@
 |  ------  |  ---------  |  -----------  |
 | id | integer | presence (primary key) |
 | name | string | presence |
+| description | string | presence |
 | location | string | presence |
+| latitude | float | presence |
+| longitude | float | presence |
 | price | float | presence |
-| average_rating | float |  |
 | created_at | datetime | presence |
 | updated_at | datetime | presence |
 
