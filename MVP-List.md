@@ -1,6 +1,6 @@
 # MVP List
 
-TipCamp is a HipCamp clone for finding campsites on summits and other high points. It allows users to search for, reserve, and review campsites.
+Campster is a HipCamp clone for finding campsites for camping trips. It allows users to search for, reserve, and review campsites.
 
 ### 1. Hosted on Heroku (December 9, 2019)
 ### 2. User account creation/authentication and demo login (December 11, 2019 - 2 days)
