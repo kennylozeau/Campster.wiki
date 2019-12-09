@@ -10,7 +10,6 @@ The components which are rendered consistently are organized as follows:
 What follows are the frontend routes and the subsequent components which will be rendered upon navigating to each route:
 * /
   * SearchBar
-  * Categories
 * /login
   * SessionForm
 * /signup
@@ -19,6 +18,9 @@ What follows are the frontend routes and the subsequent components which will be
   * CampsiteIndex
     * CampsiteIndexItem
   * MapResults
+* /trips
+  * Profile
+  * Reservations
 * /campsites/:campsiteId
   * Photos
   * ReserverationModal
