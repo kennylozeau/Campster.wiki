@@ -8,7 +8,6 @@ Campster is a HipCamp clone for finding campsites for camping trips. It allows u
 * Some features will be restricted based on login status
 * A demo account will be available to preview the site
 ### 3. Campsites (December 13, 2019 - 2 days)
-* Campsites will have categories (mountain top, cliffside, volcano, etc.)
 * Campsites will have at least one photo
 * Campsites will display relevant booking information (availability, location, price, etc.)
 ### 4. Reservations (December 15, 2019 - 2 days)
