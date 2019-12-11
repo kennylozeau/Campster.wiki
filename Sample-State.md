@@ -4,7 +4,7 @@
     campsites: {
       1: {
         id: 1,
-        name: "Brewster River Camping",,
+        name: "Brewster River Camping",
         description: "Riverside camping",
         latitude: 44.613609,
         longitude: -72.821579,
