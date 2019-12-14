@@ -23,7 +23,7 @@ What follows are the frontend routes and the subsequent components which will be
   * Reservations
 * /campsites/:campsiteId
   * Photos
-  * ReserverationModal
+  * ReservationModal
   * CampsiteItem
     * Reviews
 * /users/:userId
