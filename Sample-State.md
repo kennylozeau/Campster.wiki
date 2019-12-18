@@ -67,7 +67,7 @@
     }
   },
   ui: {
-    loading: false
+    modal: "login"
   },
   errors: {
     login: ["Sorry, invalid username or password!"]
